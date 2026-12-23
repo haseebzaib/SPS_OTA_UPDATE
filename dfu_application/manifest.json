@@ -1,6 +1,6 @@
 {
     "format-version": 1,
-    "time": 1797990208,
+    "time": 1797964766,
     "files": [
         {
             "type": "application",
@@ -10,11 +10,10 @@
             "image_index": "0",
             "slot_index_primary": "1",
             "slot_index_secondary": "2",
-            "version_MCUBOOT": "2.0.10+1",
-            "size": 306772,
-            "file": "sps-2.0.10-1-36cc7e86.bin",
-            "modtime": 1797990208,
-            "sha256": "36cc7e8687c239b51a7d980abc2c4b691f731a99b255f689307fc4685034af05"
+            "version_MCUBOOT": "2.0.7+1",
+            "size": 341556,
+            "file": "smart_power_socket.signed.bin",
+            "modtime": 1797964765
         }
     ],
     "name": "smart_power_socket"
